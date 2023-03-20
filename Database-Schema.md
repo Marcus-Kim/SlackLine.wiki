@@ -1,1 +1,1 @@
-/home/kimjuh/appAcademy/slackline/dbdiagram.png
+![dbdiagram](https://github.com/Marcus-Kim/SlackLine/blob/main/dbdiagram.png)
