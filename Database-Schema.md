@@ -1,0 +1,1 @@
+/home/kimjuh/appAcademy/slackline/dbdiagram.png
