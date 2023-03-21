@@ -8,7 +8,7 @@ store = {
       [channelId]: {
         channelData,
       },
-    }
+    },
 
     // Get a specific channel
     singleChannel: {channelData},
